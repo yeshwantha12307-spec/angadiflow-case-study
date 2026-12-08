@@ -1,0 +1,94 @@
+================================================================================
+ANGADIFLOW CASE STUDY — SCREENSHOT CHECKLIST & GITHUB PUBLISH COMMANDS
+================================================================================
+
+1. DESKTOP & MOBILE SCREENSHOT CHECKLIST (8–10 CAPTURES)
+--------------------------------------------------------------------------------
+Save all captures inside: ./screenshots/
+
+Desktop (1440 x 900)
+[x] 01-hero-3d-desktop.png
+    Route: https://angadiflow.in/
+    View:  Hero section with interactive Three.js 3D Bistro Scene & value prop
+
+[x] 02-workflow-operations-desktop.png
+    Route: https://angadiflow.in/#workflow (scrolled to workflow / operations)
+    View:  Connected 6-Stage Horizontal Workflow Reel & Diner/KDS Operations
+
+[x] 03-floor-plan-simulator-desktop.png
+    Route: https://angadiflow.in/#tables
+    View:  Interactive Dining Room Floor Plan + Live Table Dossier TiltCard
+
+[x] 04-payment-simulator-desktop.png
+    Route: https://angadiflow.in/#payments
+    View:  Live Cashfree UPI Checkout Simulator & Real-Time Revenue Ledger
+
+[x] 05-analytics-velocity-desktop.png
+    Route: https://angadiflow.in/#analytics
+    View:  Restaurant Intelligence KPIs, Hourly Velocity Chart & Category Share
+
+[x] 06-sticky-product-story-desktop.png
+    Route: https://angadiflow.in/#story
+    View:  Connected Operational Sequence (Sticky Split Simulation Viewport)
+
+[x] 09-role-aware-login-desktop.png
+    Route: https://angadiflow.in/login
+    View:  Two-Step Role-Aware Authentication Portal (Founder / Team / Shop Owner)
+
+Mobile (390 x 844)
+[x] 07-customer-qr-menu-mobile.png
+    Route: https://angadiflow.in/t/agf_table_01_demo
+    View:  Zero-App Diner QR Menu (Flowspace Basalt, Veg/Non-Veg filter, Cart bar)
+
+[x] 08-order-tracker-mobile.png
+    Route: https://angadiflow.in/t/agf_table_01_demo/order/demo-order-101
+    View:  Live Diner Order Status Tracker, Payment Verification & GST Receipt
+
+[x] 10-hero-responsive-mobile.png
+    Route: https://angadiflow.in/
+    View:  Mobile Responsive Hero Layout & Sticky Header with Language Selector
+
+Optional Walkthrough Video / GIF:
+[ ] Drop a 20-40s recorded walkthrough at: ./assets/demo.gif
+
+
+2. PRE-PUBLISH SECURITY VERIFICATION
+--------------------------------------------------------------------------------
+Before pushing publicly, confirm NO sensitive files exist inside this folder:
+- Zero .env / .env.local files
+- Zero Supabase keys, service-role secrets, or database URIs
+- Zero Cashfree or Razorpay API secrets
+- Zero proprietary source code files copied into the case study
+
+
+3. STANDALONE PUBLIC GITHUB REPOSITORY PUBLISH COMMANDS
+--------------------------------------------------------------------------------
+Run these commands from inside the angadiflow-case-study folder:
+
+# Step 1: Enter the standalone case-study folder
+cd angadiflow-case-study
+
+# Step 2: Initialize an isolated Git repository (separate from main source repo)
+git init
+git branch -M main
+
+# Step 3: Stage all public case-study assets and documentation
+git add .
+
+# Step 4: Verify no .env or secret files are staged
+git status
+
+# Step 5: Create initial public commit
+git commit -m "docs: add AngadiFlow engineering portfolio case study"
+
+# Step 6: Create an empty public GitHub repo named "angadiflow-case-study",
+# then link your remote (replace <YOUR_GITHUB_USERNAME> with your handle):
+git remote add origin https://github.com/<YOUR_GITHUB_USERNAME>/angadiflow-case-study.git
+
+# Step 7: Push to GitHub
+git push -u origin main
+
+--------------------------------------------------------------------------------
+Optional (GitHub CLI shortcut if `gh` is installed & authenticated):
+  gh repo create angadiflow-case-study --public --source=. --remote=origin --push
+--------------------------------------------------------------------------------
